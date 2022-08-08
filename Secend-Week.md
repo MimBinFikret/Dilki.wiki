@@ -1,0 +1,1 @@
+Buraya anlatıyor adam.
